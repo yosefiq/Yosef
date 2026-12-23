@@ -1,0 +1,136 @@
+html {
+    background-image: url('img.jpg');
+    background-position: center;
+    background-size: cover;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    background-color: #24272b;
+    color: white;
+    text-align: center;
+    overflow: hidden;
+}
+
+body::before {
+    content: "X";
+    position: fixed;
+    right: 9vw;
+    top: 16vh;
+    z-index: 0;
+    color: rgba(87, 218, 255, 0.7);
+    font: 900 clamp(78px, 13vw, 190px)/1 Arial, sans-serif;
+    text-shadow: 0 0 18px rgba(0, 196, 255, 0.85), 0 0 58px rgba(161, 52, 255, 0.65);
+    pointer-events: none;
+    user-select: none;
+    animation: floatingX 6s ease-in-out infinite;
+}
+
+body::after {
+    content: "";
+    position: fixed;
+    right: 7vw;
+    top: 18vh;
+    width: clamp(120px, 17vw, 260px);
+    height: clamp(120px, 17vw, 260px);
+    border: 2px solid rgba(255, 65, 164, 0.32);
+    border-radius: 28%;
+    transform: rotate(45deg);
+    box-shadow: 0 0 28px rgba(255, 65, 164, 0.3), inset 0 0 28px rgba(0, 196, 255, 0.22);
+    pointer-events: none;
+    animation: floatingFrame 8s ease-in-out infinite reverse;
+}
+
+@keyframes floatingX {
+    0%, 100% { transform: translate3d(0, 0, 0) rotate(-8deg) scale(1); opacity: 0.58; }
+    50% { transform: translate3d(-22px, 20px, 0) rotate(8deg) scale(1.08); opacity: 0.92; }
+}
+
+@keyframes floatingFrame {
+    0%, 100% { transform: translate3d(0, 0, 0) rotate(45deg) scale(0.92); opacity: 0.35; }
+    50% { transform: translate3d(-20px, 22px, 0) rotate(58deg) scale(1.08); opacity: 0.7; }
+}
+
+h1 {
+    position: relative;
+    z-index: 1;
+    text-shadow: 0.1em 0.1em 0.2em black;
+    font-size: 25px;
+    color: white;
+}
+
+a {
+    text-decoration: none;
+}
+
+#progress {
+    display: block;
+}
+
+#menu {
+    position: relative;
+    z-index: 1;
+    display: block;
+}
+
+#crypto {
+    position: relative;
+    z-index: 1;
+    display: none;
+}
+
+#tools {
+    display: none;
+}
+
+#lnx {
+    display: none;
+}
+
+#mods {
+    display: none;
+}
+
+.btn {
+    background-color: #003263;
+    color: white;
+    width: 227px;
+    height: 46px;
+    padding-bottom: 5px;
+    text-align: center;
+    font-size: 20px;
+    margin-top: 8px;
+    margin-bottom: 8px;
+    margin-left: 5px;
+    margin-right: 5px;
+    border-style: none;
+    transition-duration: 0.4s;
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+.btn:hover {
+    background-color: #0069d9;
+}
+
+.btn-onln {
+    background-color: #076300;
+}
+
+.btn-onln:hover {
+    background-color: #18891b;
+}
+
+.btn-toolbox {
+    background-color: #ae2301;
+}
+
+.btn-toolbox:hover {
+    background-color: #d42a01;
+}
+
+.btn-multi {
+    background-color: #b8860b;
+}
+
+.btn-multi:hover {
+    background-color: #daa520;
+}
